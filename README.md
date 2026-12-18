@@ -1,6 +1,6 @@
-# RSD Company Page
+# RSDS Company Page
 
-Modern React workspace for RSD Software. The signed-in workspace presents applications,
+Modern React workspace for RSD Software (`rsds-company-page`). The signed-in workspace presents applications,
 including a distinct AI Job Extractor area, and the Company page carries forward the
 legacy marketing content in English and Polish.
 
